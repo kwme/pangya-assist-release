@@ -23,7 +23,7 @@ repo นี้มีไว้สำหรับดาวน์โหลดไฟ
 | ส่วน | ไฟล์ | ใช้กับ |
 |---|---|---|
 | [1. DMG (Mac)](#1-dmg--mac) | `Pangya-Assist-<เวอร์ชัน>-mac-arm64.dmg` (หรือ `.app.zip`) | Mac ชิป Apple (M1 ขึ้นไป) |
-| [2. EXE (Windows)](#2-exe--windows) | ไม่มีไฟล์ EXE ให้ใช้ส่วนขยายในเบราว์เซอร์แทน | Windows |
+| [2. EXE (Windows)](#2-exe--windows) | `Pangya-Assist-<เวอร์ชัน>-windows-x64.exe` ไฟล์เดียว ไม่ต้องติดตั้ง | Windows 10 / 11 (64 บิต) |
 | [3. Extension (Chrome)](#3-extension--chrome) | `Pangya-Assist-Extension-<เวอร์ชัน>.zip` | Chrome บน Windows / Mac / Linux |
 
 ตรวจไฟล์ที่ดาวน์โหลดได้ด้วย `SHA256SUMS.txt` ในหน้า release เดียวกัน
@@ -61,10 +61,18 @@ repo นี้มีไว้สำหรับดาวน์โหลดไฟ
 
 ### 2. EXE · Windows
 
-**ยังไม่มีไฟล์ EXE** บน Windows ให้เล่นเกมผ่าน**เบราว์เซอร์** (`play.pangyaxlab.com` ใน Chrome) แล้วติดตั้งส่วนขยายตาม[ส่วนที่ 3](#3-extension--chrome)
+แอปแบบเดียวกับตัว Mac: เปิดหน้าเว็บเกม `play.pangyaxlab.com` ในหน้าต่างของตัวเอง พร้อมแผง Pangya Assist **ไฟล์เดียว ไม่ต้องติดตั้ง** ดับเบิลคลิกแล้วเล่นได้เลย
 
-- ส่วนขยายทำงานกับเกมเวอร์ชันเว็บเท่านั้น **ใช้กับโปรแกรมเกมแบบติดตั้ง (EXE) ไม่ได้**
-- แนะนำ Google Chrome ส่วน Microsoft Edge ติดตั้งส่วนขยายของ Chrome ได้ แต่ยังไม่ได้ทดสอบ
+1. ดาวน์โหลด `Pangya-Assist-<เวอร์ชัน>-windows-x64.exe` วางไว้ที่ไหนก็ได้ (เช่น Desktop)
+2. ดับเบิลคลิกเปิด
+3. ครั้งแรก Windows อาจขึ้น **"Windows protected your PC"** เพราะไฟล์ไม่มีใบรับรองนักพัฒนาแบบเสียเงิน ให้กด **More info → Run anyway**
+4. ล็อกอินเกมในหน้าต่างนั้นตามปกติ แผงจะขึ้นเอง
+
+- เมนู **View**: แสดง/ซ่อนแผง (Ctrl+Shift+P) · ปิดเสียงเกม (Ctrl+Shift+M) · โหลดเกมใหม่ (Ctrl+R) · เต็มจอ (F11)
+- ใช้ตัวแสดงเว็บ **WebView2** (Microsoft Edge) ที่มากับ Windows 10/11 ถ้าเปิดแล้วไม่มีหน้าต่างขึ้น ให้ติดตั้ง [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (Evergreen) แล้วเปิดใหม่
+- ค่าตั้งของแผงเก็บที่ `%APPDATA%\com.local.pangyaassist` ลบไฟล์ exe ทิ้งได้เลยเมื่อไม่ใช้
+- นี่**ไม่ใช่**ตัวช่วยสำหรับโปรแกรมเกมแบบติดตั้ง (EXE ของเกม) ใช้กับเกมเวอร์ชันเว็บเท่านั้น
+- ถ้าอยากเล่นใน Chrome แทน ใช้[ส่วนขยายในส่วนที่ 3](#3-extension--chrome)
 
 ---
 
